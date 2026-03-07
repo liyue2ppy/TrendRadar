@@ -70,14 +70,15 @@ platforms:
     - id: "ifeng"
       name: "凤凰网"
     - id: "tieba"
-      name: "贴吧"
-    - id: "weibo"
-      name: "微博"
-    - id: "douyin"
-      name: "抖音"
+    #   name: "贴吧"
+    # - id: "weibo"
+    #   name: "微博"
+    # - id: "douyin"
+    #   name: "抖音"
     - id: "zhihu"
       name: "知乎"
-
+    - id: "chongbuluo"
+      name: "虫部落"
 
 
 # ===============================================================
